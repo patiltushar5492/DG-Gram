@@ -60,23 +60,23 @@ export default function Login() {
   };
 
   // ── Quick-fill for demo/testing ─────────────────────────────────────────────
-  // const fillAdmin = () => {
-  //   setEmail('admin@grampanchayat.gov.in');
-  //   setPassword('Admin@123');
-  //   if (captchaData.captchaCode) {
-  //     setCaptchaInput(captchaData.captchaCode);
-  //   }
-  //   setErrorMsg('');
-  // };
+  const fillAdmin = () => {
+    setEmail('admin@grampanchayat.gov.in');
+    setPassword('Admin@123');
+    if (captchaData.captchaCode) {
+      setCaptchaInput(captchaData.captchaCode);
+    }
+    setErrorMsg('');
+  };
 
-  // const fillCitizen = () => {
-  //   setEmail('citizen@example.com');
-  //   setPassword('Citizen@123');
-  //   if (captchaData.captchaCode) {
-  //     setCaptchaInput(captchaData.captchaCode);
-  //   }
-  //   setErrorMsg('');
-  // };
+  const fillCitizen = () => {
+    setEmail('citizen@example.com');
+    setPassword('Citizen@123');
+    if (captchaData.captchaCode) {
+      setCaptchaInput(captchaData.captchaCode);
+    }
+    setErrorMsg('');
+  };
 
   // ── Form submit ─────────────────────────────────────────────────────────────
   const handleLogin = async (e) => {
@@ -156,7 +156,7 @@ export default function Login() {
         {/* ── Main Login Card ── */}
         <div className="bg-white rounded-3xl border border-slate-200 shadow-xl shadow-slate-100 p-7 space-y-5">
 
-          {/* Quick-fill pills (demo helpers) */}
+          {/* Quick-fill pills (demo helpers)
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-3 space-y-1.5">
             <p className="text-[10px] font-bold text-amber-700 uppercase tracking-wider flex items-center gap-1">
               <ShieldAlert className="w-3 h-3" /> डेमो क्रेडेन्शियल्स (Demo Quick Fill)
@@ -177,7 +177,7 @@ export default function Login() {
                 👤 नागरिक (Citizen) भरा
               </button>
             </div>
-          </div>
+          </div> */}
 
           {/* Error message */}
           {errorMsg && (
