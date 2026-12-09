@@ -60,23 +60,23 @@ export default function Login() {
   };
 
   // ── Quick-fill for demo/testing ─────────────────────────────────────────────
-  const fillAdmin = () => {
-    setEmail('admin@grampanchayat.gov.in');
-    setPassword('Admin@123');
-    if (captchaData.captchaCode) {
-      setCaptchaInput(captchaData.captchaCode);
-    }
-    setErrorMsg('');
-  };
+  // const fillAdmin = () => {
+  //   setEmail('admin@grampanchayat.gov.in');
+  //   setPassword('Admin@123');
+  //   if (captchaData.captchaCode) {
+  //     setCaptchaInput(captchaData.captchaCode);
+  //   }
+  //   setErrorMsg('');
+  // };
 
-  const fillCitizen = () => {
-    setEmail('citizen@example.com');
-    setPassword('Citizen@123');
-    if (captchaData.captchaCode) {
-      setCaptchaInput(captchaData.captchaCode);
-    }
-    setErrorMsg('');
-  };
+  // const fillCitizen = () => {
+  //   setEmail('citizen@example.com');
+  //   setPassword('Citizen@123');
+  //   if (captchaData.captchaCode) {
+  //     setCaptchaInput(captchaData.captchaCode);
+  //   }
+  //   setErrorMsg('');
+  // };
 
   // ── Form submit ─────────────────────────────────────────────────────────────
   const handleLogin = async (e) => {
